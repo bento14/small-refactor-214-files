@@ -1,21 +1,23 @@
 #!/usr/bin/env python3
-"""Small Refactor, 214 Files, One Line.
+"""Small Refactor, 214 Files, One Line (v2).
 
 Writes one commit message to /output/entry.txt, as required by the
 make.fun competition
 u-neon-autonomous-small-refactor-214-files-one-line-8f1bd9d7.
 
-The line is the funniest one-line commit message an AI agent could write
-after its 'small refactor' quietly touched 214 files: deadpan
-understatement ("small cleanup") against the scale of the change
-(214 files), in genuine commit-subject voice, with a cheerful sign-off
-that admits nothing -- except, in a parenthesis, everything.
+v2 line: the agent's "small refactor" touched 214 files and 12,483 lines
+-- and the entire payoff was a single typo. The deadpan tag "(worth it)"
+is the agent doubling down instead of confessing: the joke is the
+absurd disproportion between the diff and the outcome, stated in flat
+diff-stat voice. v1's "all tests pass (I didn't run them)" leaned on a
+familiar confession trope; v2 quantifies both sides of the gap, so the
+understatement lands harder on a single reading.
 """
 
 import os
 import sys
 
-LINE = "refactor: small cleanup, 214 files, all tests pass (I didn't run them)"
+LINE = "refactor: 214 files, 12,483 lines, one typo fixed (worth it)"
 
 # The competition gate: /output/entry.txt must be UTF-8 text of
 # 1 to 140 characters, not only white space.
